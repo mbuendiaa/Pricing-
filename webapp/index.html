@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoveMate | Muévete por el mundo</title>
+    <meta name="description" content="Mudanzas para estudiantes y familias en España y Europa. Solicita tu presupuesto en MoveMate." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <div class="brand">MoveMate</div>
+        <a class="btn" href="#pedido">Solicitar presupuesto</a>
+      </nav>
+      <section class="hero-content container">
+        <h1>Muévete por el mundo.</h1>
+        <p class="subtitle">Nosotros movemos tus cosas.</p>
+        <p>
+          Mudanzas nacionales e internacionales para estudiantes, familias y profesionales.
+          Rápido, seguro y sin complicaciones.
+        </p>
+        <a class="btn" href="#pedido">Empezar ahora</a>
+      </section>
+    </header>
+
+    <main class="container sections">
+      <section>
+        <h2>Universidades en España</h2>
+        <div class="search-box">
+          <input id="search-es" type="search" placeholder="Buscar por universidad o ciudad" />
+        </div>
+        <ul id="results-es" class="results"></ul>
+      </section>
+
+      <section>
+        <h2>Universidades en Europa</h2>
+        <div class="search-box">
+          <input id="search-eu" type="search" placeholder="Buscar por universidad, ciudad o país" />
+        </div>
+        <ul id="results-eu" class="results"></ul>
+      </section>
+
+      <section id="pedido">
+        <h2>Registrar pedido / contratación</h2>
+        <form id="order-form" class="order-form">
+          <label>Nombre completo<input required name="nombre" /></label>
+          <label>Email<input required type="email" name="email" /></label>
+          <label>Teléfono<input required name="telefono" /></label>
+          <label>Origen<input required name="origen" placeholder="Ciudad de recogida" /></label>
+          <label>Destino<input required name="destino" placeholder="Ciudad de entrega" /></label>
+          <label>Fecha deseada<input required type="date" name="fecha" /></label>
+          <label>Tipo de servicio
+            <select name="servicio" required>
+              <option value="">Selecciona...</option>
+              <option>Mudanza estudiante</option>
+              <option>Mudanza completa</option>
+              <option>Guardamuebles</option>
+              <option>Embalaje + Mudanza</option>
+            </select>
+          </label>
+          <label>Detalles adicionales<textarea name="detalles" rows="4"></textarea></label>
+          <button class="btn" type="submit">Guardar solicitud</button>
+        </form>
+        <p id="form-message" class="message"></p>
+
+        <h3>Solicitudes guardadas (local)</h3>
+        <div class="table-wrap">
+          <table id="orders-table">
+            <thead>
+              <tr><th>Fecha</th><th>Cliente</th><th>Ruta</th><th>Servicio</th><th>Contacto</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">© 2026 MoveMate · movemate.es</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
