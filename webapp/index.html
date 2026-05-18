@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoveMate | Muévete por el mundo</title>
+    <meta name="description" content="MoveMate: mudanzas premium para estudiantes y profesionales en España y Europa." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header class="header glass">
+      <div class="container nav">
+        <a href="#inicio" class="brand">
+          <img src="https://movemate-auhtwdkyn6.live-website.com/wp-content/uploads/2026/02/movamate-2-1.png" alt="MoveMate" />
+        </a>
+        <nav>
+          <a href="#servicios">Servicios</a>
+          <a href="#universidades">Universidades</a>
+          <a href="#pedido">Contratar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero container reveal">
+        <span class="chip">Mudanzas internacionales</span>
+        <h1>Muévete por el mundo.</h1>
+        <p class="subtitle">Nosotros movemos tus cosas.</p>
+        <p class="lead">Una experiencia premium: recogida, almacenaje y entrega con seguimiento para estudiantes, familias y profesionales.</p>
+        <div class="cta">
+          <a class="btn" href="#pedido">Solicitar presupuesto</a>
+          <a class="btn ghost" href="#universidades">Buscar universidad</a>
+        </div>
+      </section>
+
+      <section id="servicios" class="container reveal">
+        <h2>Servicios diseñados para ti</h2>
+        <div class="grid cards">
+          <article class="card"><h3>📦 Embalaje inteligente</h3><p>Material profesional y protección por tipo de objeto.</p></article>
+          <article class="card"><h3>🚚 Recogida y entrega</h3><p>Puerta a puerta con franjas horarias confirmadas.</p></article>
+          <article class="card"><h3>🏢 Guardamuebles</h3><p>Almacenaje seguro por días, semanas o meses.</p></article>
+          <article class="card"><h3>🌍 Cobertura europea</h3><p>Operaciones entre España y principales ciudades europeas.</p></article>
+        </div>
+      </section>
+
+      <section id="universidades" class="container reveal panel">
+        <h2>Buscador de universidades</h2>
+        <div class="toolbar">
+          <div class="tabs">
+            <button class="tab active" data-tab="es">España</button>
+            <button class="tab" data-tab="eu">Europa</button>
+          </div>
+          <input id="search-text" type="search" placeholder="Buscar universidad o ciudad" />
+          <select id="country-filter"><option value="">Todos los países</option></select>
+        </div>
+        <p id="results-count" class="muted"></p>
+        <ul id="results" class="results"></ul>
+      </section>
+
+      <section id="pedido" class="container reveal panel">
+        <h2>Contrata tu mudanza</h2>
+        <form id="order-form" class="grid form-grid">
+          <input required name="nombre" placeholder="Nombre completo" />
+          <input required type="email" name="email" placeholder="Email" />
+          <input required name="telefono" placeholder="Teléfono" />
+          <input required name="origen" placeholder="Ciudad origen" />
+          <input required name="destino" placeholder="Ciudad destino" />
+          <input required type="date" name="fecha" />
+          <select name="servicio" required>
+            <option value="">Tipo de servicio</option><option>Mudanza estudiante</option><option>Mudanza completa</option><option>Guardamuebles</option><option>Embalaje + Mudanza</option>
+          </select>
+          <select name="volumen" required>
+            <option value="">Volumen estimado</option><option value="pequeno">Pequeño</option><option value="medio">Medio</option><option value="grande">Grande</option>
+          </select>
+          <textarea name="detalles" rows="4" placeholder="Detalles adicionales"></textarea>
+          <button class="btn" type="submit">Guardar solicitud</button>
+        </form>
+        <p id="estimator" class="estimator"></p>
+        <p id="form-message" class="ok"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
